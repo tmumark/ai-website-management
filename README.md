@@ -8,9 +8,14 @@
 - **Google Ads 監控** — 追蹤廣告成效、關鍵字表現與花費分析
 - **SEO/AEO 分析** — 搜尋引擎最佳化與 AI 引擎最佳化內容策略規劃
 
-## 報告結構
+## 專案結構
 
 ```
+contracts/              合約管理專案
+├── active/             進行中的合約
+├── archived/           已結案的合約
+├── templates/          合約範本
+└── tracking.md         合約追蹤總表
 daily-reports/          每日維護報告（Markdown）
 tw119_AEO文章待新增清單.md   AEO 文章規劃清單
 tw119_Google_Ads探索報告.md  Google Ads 成效分析報告
